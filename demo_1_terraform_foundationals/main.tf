@@ -4,10 +4,6 @@ terraform {
       source  = "CiscoDevNet/aci"
       version = ">=2.18.0"
     }
-    mso = {
-      source  = "CiscoDevNet/mso"
-      version = "1.6.0"
-    }
   }
 }
 
@@ -16,12 +12,6 @@ provider "aci" {
   password   = var.apic_password
   url        = "https://10.122.18.27"
   annotation = ""
-}
-
-provider "mso" {
-  username = "admin"
-  password = var.apic_password
-  url      = "https://10.122.18.28"
 }
 
 data "aci_tenant" "myTenant" {
